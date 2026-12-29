@@ -1,0 +1,1 @@
+{ "name": "Streamer Pro", "short_name": "Streamer Pro", "start_url": "/", "display": "standalone", "background_color": "#1b1d22", "theme_color": "#1b1d22", "icons": [{ "src": "img/ikon.svg", "sizes": "any", "type": "image/svg+xml" }] }

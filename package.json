@@ -1,0 +1,27 @@
+{
+  "name": "streamer-pro",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Komentar YouTube dan TikTok, donasi Trakteer, Saweria, dan SociaBuzz, serta soundboard dalam satu layar untuk streamer.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test",
+    "simulate": "node scripts/simulate.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.100.0"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "cloudflare": {
+    "bindings": {
+      "ADMIN_PASSWORD": {
+        "description": "Password untuk membuka dashboard. Minimal 10 karakter, dan jangan pakai password yang sama dengan akun lain."
+      }
+    }
+  }
+}
